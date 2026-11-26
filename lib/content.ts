@@ -687,11 +687,6 @@ export const portfolio: PortfolioGroup[] = [
         href: "/case-studies/mahattaart-custom-wall-decor",
       },
       {
-        title: "Izhaara · D2C personalised gifting store",
-        body: "A brand and e-commerce platform I am building from scratch: product personalisation, hampers, Razorpay checkout, admin panel and analytics, designed for repeat purchase and SEO from day one.",
-        tag: "Real work",
-      },
-      {
         title: "Catalog operations · VLE Bazaar",
         body: "Product listings, content and updates for the website; about 11% traffic growth and 8% conversion improvement during the engagement.",
         tag: "Real work",
@@ -734,11 +729,6 @@ export const portfolio: PortfolioGroup[] = [
         body: "Pricing display, wall-size input and preview flow tested on Statsig at the step where visitors dropped.",
         tag: "Real work",
         href: "/case-studies/mahattaart-custom-wall-decor",
-      },
-      {
-        title: "Izhaara storefront",
-        body: "Homepage, collection pages and a product page with live personalisation preview, built mobile-first with conversion in mind.",
-        tag: "Real work",
       },
       {
         title: "Ad-to-page match checklist",
